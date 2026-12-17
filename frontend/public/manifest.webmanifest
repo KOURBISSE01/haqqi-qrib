@@ -1,0 +1,19 @@
+{
+  "name": "Haqqi Qrib — حقّي قريب",
+  "short_name": "Haqqi Qrib",
+  "description": "Catalogue de services, documents fictifs et participation de quartier. Fonctionne hors connexion pour les fiches déjà consultées.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#0f4c3a",
+  "background_color": "#0f1716",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-1024.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

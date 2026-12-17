@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Haqqi Qrib</string>
+    <string name="title_activity_main">Haqqi Qrib</string>
+    <string name="package_name">app.haqqi.qrib</string>
+    <string name="custom_url_scheme">app.haqqi.qrib</string>
+</resources>

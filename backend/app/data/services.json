@@ -1,0 +1,1029 @@
+[
+  {
+    "id": "rnp-inscription",
+    "version": "2026-12-16.1",
+    "category": "identite",
+    "institution": "RNP",
+    "title": {
+      "fr": "Préparer mon inscription au RNP",
+      "ar": "الاستعداد للتسجيل في السجل الوطني للسكان",
+      "en": "Prepare my RNP registration",
+      "zgh": "ⵙⵙⴳⵎ ⴰⵣⵎⵎⴻⵎ ⵉⵏⵓ ⴳ RNP"
+    },
+    "summary": {
+      "fr": "Comprendre la préinscription facultative, le passage au Centre de Services aux Citoyens et le suivi de la demande.",
+      "ar": "فهم التسجيل المسبق الاختياري وإيداع الطلب بمركز خدمات المواطنين وتتبع الطلب.",
+      "en": "Understand the optional pre-registration, the visit to the Citizen Services Centre and how to track the application.",
+      "zgh": "ⴼⵀⵎ ⴰⵣⵎⵎⴻⵎ ⴰⴼⴰⵢⴷⴰⵏ ⴷ ⵜⵣⵔⵉ ⵖⵔ ⵓⵙⴳⵔ ⵏ ⵉⵎⴰⵙⵙⴰⵏⵏ ⴷ ⵓⵎⵓⵙⵙⵓ ⵏ ⵓⵣⵎⵎⴻⵎ."
+    },
+    "keywords": [
+      "identité",
+      "identite",
+      "inscription",
+      "registre population",
+      "هوية",
+      "السجل الوطني للسكان",
+      "تسجيل"
+    ],
+    "steps": [
+      {
+        "text": {
+          "fr": "La préinscription en ligne est facultative. Le chargement des scans pendant cette étape est également facultatif.",
+          "ar": "التسجيل المسبق عبر الإنترنت اختياري، وكذلك تحميل نسخ الوثائق خلال هذه المرحلة.",
+          "en": "Online pre-registration is optional. Uploading scans during this step is also optional.",
+          "zgh": "ⴰⵣⵎⵎⴻⵎ ⵙ ⵓⵎⵉⴹⴰⵏ ⴰⴼⴰⵢⴷⴰⵏ. ⴰⵙⵉⵙⵍ ⵏ ⵜⵙⵏⴰⵜⵉⵏ ⴳ ⵜⵣⵔⵉ ⴰⴷ ⴰⴼⴰⵢⴷⴰⵏ ⵓⵍⴰ ⵏⵜⵜⴰ."
+        },
+        "source_id": "rnp-procedure"
+      },
+      {
+        "text": {
+          "fr": "Consulter les pièces correspondant à sa situation sur le portail RNP, puis déposer le dossier au Centre de Services aux Citoyens compétent pour son lieu de résidence.",
+          "ar": "راجع الوثائق المناسبة لوضعيتك على بوابة السجل، ثم أودع الملف بمركز خدمات المواطنين التابع لمحل إقامتك.",
+          "en": "Check the documents matching your situation on the RNP portal, then submit the file to the Citizen Services Centre for your place of residence.",
+          "zgh": "ⵙⵙⵏ ⵜⵎⵓⵔⴰ ⵉⵎⵙⴰⵙⴰⵏ ⴷ ⵓⴷⴷⵉⵙ ⵏⴽ ⴳ ⵓⵙⴳⵔ RNP, ⵓⵔ ⵜⵙⵓⴳⵓⵔ ⴰⴼⴰⵢⵍ ⴳ ⵓⵙⴳⵔ ⵏ ⵉⵎⴰⵙⵙⴰⵏⵏ ⵏ ⵜⵖⵔⵎⵜ ⵏ ⵜⵎⴷⵉⵔⵜ ⵏⴽ."
+        },
+        "source_id": "rnp-procedure"
+      },
+      {
+        "text": {
+          "fr": "Conserver le récépissé remis au dépôt : son numéro permet de suivre le traitement de la demande.",
+          "ar": "احتفظ بالوصل المسلم عند الإيداع، فرقم التسجيل الوارد فيه يتيح تتبع معالجة الطلب.",
+          "en": "Keep the receipt given at submission: its number lets you track the application.",
+          "zgh": "ⵃⴹⵓ ⴰⵔⵎⵉⵥ ⵉⵜⵜⵓⴼⴽⴰⵏ ⴳ ⵓⵙⵓⴳⵓⵔ: ⵓⵟⵟⵓⵏ ⵉⵙⵙⵉⵏ ⴰⵎⵓⵙⵙⵓ ⵏ ⵓⵣⵎⵎⴻⵎ."
+        },
+        "source_id": "rnp-procedure"
+      }
+    ],
+    "limits": {
+      "fr": "Cette fiche ne réalise aucune inscription et ne recueille ni pièce d’identité ni donnée biométrique. Consulter la source pour les pièces et les situations particulières.",
+      "ar": "هذه الصفحة لا تسجلك في السجل ولا تجمع وثائق الهوية أو البيانات البيومترية. راجع المصدر للوثائق والحالات الخاصة.",
+      "en": "This page does not perform any registration and collects no identity document or biometric data. Check the source for documents and special cases.",
+      "zgh": "ⵜⴰⵙⵏⴰ ⴰⴷ ⵓⵔ ⵜⵙⵙⵓⴳⵓⵔ ⴰⵣⵎⵎⴻⵎ ⴷ ⵓⵔ ⵜⵙⵉⵙⵍ ⵜⴰⵎⵓⵔⵜ ⵏ ⵜⵓⵙⵙⵏⴰ ⵏⵖ ⵜⴰⴼⵔⴰⵏⵜ. ⵙⵙⵏ ⴰⵙⴰⴳⵎ ⵉ ⵜⵎⵓⵔⴰ ⴷ ⵜⵏⵎⵎⴰⵍ."
+    },
+    "sources": [
+      {
+        "id": "rnp-procedure",
+        "title": "RNP — Procédure d’inscription",
+        "url": "https://www.rnp.ma/en/web/rnp_pub/enrol-inscription",
+        "checked_on": "2026-12-16",
+        "excerpt": "Je remplis le formulaire de pré-inscription en ligne (étape facultative) […] Le chargement des scans des pièces justificatives (facultatif) […] Remise d’un récépissé avec un numéro d’inscription permettant de faire le suivi du traitement de la demande."
+      }
+    ]
+  },
+  {
+    "id": "amo-tadamon",
+    "version": "2026-12-16.1",
+    "category": "sante",
+    "institution": "CNSS",
+    "title": {
+      "fr": "Comprendre le parcours AMO Tadamon",
+      "ar": "فهم مسار التسجيل في أمو تضامن",
+      "en": "Understand the AMO Tadamon pathway",
+      "zgh": "ⴼⵀⵎ ⴰⴱⵔⵉⴷ ⵏ AMO Tadamon"
+    },
+    "summary": {
+      "fr": "Identifier les étapes institutionnelles et les registres concernés, sans calculer ni confirmer son éligibilité.",
+      "ar": "التعرف على المراحل والسجلات المعنية دون حساب الأهلية أو تأكيد الاستفادة.",
+      "en": "Identify the institutional steps and the registers involved, without calculating or confirming eligibility.",
+      "zgh": "ⵙⵙⵏ ⵜⵉⵔⴳⵉⵏ ⵜⵉⵎⴰⵙⵙⴰⵏⵉⵏ ⴷ ⵉⵙⵓⴳⴳⴰⵙⵏ ⵉⵎⵙⴰⵙⴰⵏ, ⴱⵍⴰ ⴰⵙⵉⵙⵏ ⵏⵖ ⴰⵙⵙⵏⵜⵎ ⵏ ⵜⵎⵓⵔⵜ."
+    },
+    "keywords": [
+      "AMO",
+      "tadamon",
+      "santé",
+      "couverture",
+      "assurance",
+      "تضامن",
+      "صحة",
+      "تغطية"
+    ],
+    "steps": [
+      {
+        "text": {
+          "fr": "La CNSS indique que le parcours passe par une inscription préalable au RNP et au RSU.",
+          "ar": "توضح الصندوق الوطني للضمان الاجتماعي أن المسار يمر بالتسجيل المسبق في السجل الوطني للسكان والسجل الاجتماعي الموحد.",
+          "en": "The CNSS states that the pathway requires prior registration with the RNP and the RSU.",
+          "zgh": "CNSS ⵜⵉⵏⵏⴰ ⵎⴰⵙ ⴰⴱⵔⵉⴷ ⵉⵣⵔⵉ ⵙ ⵓⵣⵎⵎⴻⵎ ⴰⵎⵣⵡⴰⵔⵓ ⴳ RNP ⴷ RSU."
+        },
+        "source_id": "cnss-amo"
+      },
+      {
+        "text": {
+          "fr": "Consulter les conditions officielles : l’évaluation dépend de l’indice socio-économique et du seuil applicable. Cette application ne les calcule pas.",
+          "ar": "راجع الشروط الرسمية، فالتقييم مرتبط بالمؤشر الاجتماعي والاقتصادي والعتبة المعتمدة. هذا التطبيق لا يحسبهما.",
+          "en": "Check the official conditions: the assessment depends on the socio-economic score and the applicable threshold. This application does not calculate them.",
+          "zgh": "ⵙⵙⵏ ⵜⵉⵡⵜⵜⵉⵍⴰⵜⵉⵏ ⵜⵉⵎⴰⵙⵙⴰⵏⵉⵏ: ⴰⵙⵎⵉⵍ ⵉⵎⵓⵙⵙⴰ ⵙ ⵓⵙⵎⵉⵍ ⴰⵏⴰⵎⵓⵏ ⴷ ⵓⵜⵔⵉⴳ ⵉⵎⵙⴰⵙⴰⵏ. ⴰⵎⵙⴳⴷⴰⵢ ⴰⴷ ⵓⵔ ⵜⵙⵉⵙⵏ ⵜⵜ."
+        },
+        "source_id": "cnss-amo"
+      },
+      {
+        "text": {
+          "fr": "La CNSS décrit une immatriculation après transmission des données par le ministère de l’Intérieur. Aucun échange institutionnel n’est réalisé ici.",
+          "ar": "تصف الصندوق عملية الترقيم بعد توصلها بالمعطيات من وزارة الداخلية. لا يتم أي تبادل مؤسساتي هنا.",
+          "en": "The CNSS describes registration after data is transmitted by the Ministry of the Interior. No institutional exchange is performed here.",
+          "zgh": "CNSS ⵜⵙⴳⵍ ⴰⵙⵙⵏⵜⵎ ⵉⴷⴼⴰⵍ ⵓⵙⴱⴷⴰⴷ ⵏ ⵜⴰⴷⴰⵜ ⵙⵖⵓⵔ ⵜⴰⵎⴰⵡⴰⵙⵜ ⵏ ⵓⴳⵯⴷⴰⵍ. ⵓⵔ ⵉⵍⵍⴰ ⵓⵙⵎⵢⴰⵡⴰⴹ ⵏ ⵜⵎⴰⵙⵙⴰⵏⵉⵏ ⴳ ⵉⵏⵏ."
+        },
+        "source_id": "cnss-amo"
+      }
+    ],
+    "limits": {
+      "fr": "Aucun droit confirmé, aucun indice calculé et aucun accès à votre dossier. Cette fiche ne permet pas de déduire la cause d’une interruption de couverture.",
+      "ar": "لا يتم تأكيد أي حق أو حساب أي مؤشر أو الولوج إلى ملفك. هذه الصفحة لا تحدد سبب توقف التغطية.",
+      "en": "No right is confirmed, no score is calculated and your file is not accessed. This page cannot determine why coverage was interrupted.",
+      "zgh": "ⵓⵔ ⵉⵍⵍⴰ ⵓⵣⵔⴼ ⵉⵜⵜⵓⵙⵙⵏⵜⵎⵏ, ⵓⵔ ⵉⵜⵜⵓⵙⵉⵙⵏ ⵓⵙⵎⵉⵍ ⴷ ⵓⵔ ⵉⵍⵍⴰ ⵓⵏⴽⵛⵎ ⵖⵔ ⵓⴼⴰⵢⵍ ⵏⴽ. ⵜⴰⵙⵏⴰ ⴰⴷ ⵓⵔ ⵜⵥⴹⵕ ⴰⵙⵙⵏ ⴰⵙⵙⴰⴳⵯ ⵏ ⵓⵙⴳⵎⵎⵉⴷ ⵏ ⵜⵎⵓⵔⵜ."
+    },
+    "sources": [
+      {
+        "id": "cnss-amo",
+        "title": "CNSS — Inscription AMO Tadamon",
+        "url": "https://www.cnss.ma/fr/assure/amo-tadamon/informations-generales/inscription",
+        "checked_on": "2026-12-16",
+        "excerpt": "L’adhésion au régime AMO TADAMON s’effectue à travers l’inscription préalable au Registre National de la Population (RNP) et au Registre Social Unifié (RSU), permettant l’évaluation de l’éligibilité de l’intéressé en fonction de l’indice socio-économique attribué. […] Une fois les données transmises par le Ministère de l’Intérieur, la Caisse Nationale de Sécurité Sociale (CNSS) procède à l’immatriculation automatique de la personne concernée et lui communique son numéro d’immatriculation."
+      }
+    ]
+  },
+  {
+    "id": "cnss-reclamation",
+    "version": "2026-12-16.1",
+    "category": "reclamation",
+    "institution": "CNSS",
+    "title": {
+      "fr": "Trouver le canal de réclamation CNSS",
+      "ar": "معرفة قناة تقديم شكاية لدى الصندوق الوطني للضمان الاجتماعي",
+      "en": "Find the CNSS complaint channel",
+      "zgh": "ⴰⴼ ⵜⴰⵙⵔⴳⵉⵜ ⵏ ⵓⵛⵛⴽⴰⵢ CNSS"
+    },
+    "summary": {
+      "fr": "Distinguer une demande d’information d’une réclamation sur les droits ou prestations d’un assuré ou ayant droit.",
+      "ar": "التمييز بين طلب المعلومات والشكاية المتعلقة بحقوق أو تعويضات المؤمن له أو ذوي الحقوق.",
+      "en": "Distinguish an information request from a complaint about the rights or benefits of an insured person or beneficiary.",
+      "zgh": "ⴱⴷⵔ ⴰⵙⵓⵍⴼ ⵏ ⵓⵙⵉⵙⵏ ⴷ ⵓⵛⵛⴽⴰⵢ ⵅⴼ ⵉⵣⵔⴼⴰⵏ ⵏⵖ ⵜⵉⵔⵎⵉⵜ ⵏ ⵓⵎⵙⵉⵙⵍⵉ ⵏⵖ ⵓⵎⵙⴳⴳⵯⴰⵙ."
+    },
+    "keywords": [
+      "réclamation",
+      "reclamation",
+      "MaCNSS",
+      "droits",
+      "prestations",
+      "شكاية",
+      "شكايات",
+      "تعويضات"
+    ],
+    "steps": [
+      {
+        "text": {
+          "fr": "Pour une demande d’information, la CNSS indique l’adresse demande.information@cnss.ma.",
+          "ar": "لطلب المعلومات، تشير الصندوق إلى العنوان demande.information@cnss.ma.",
+          "en": "For an information request, the CNSS gives the address demande.information@cnss.ma.",
+          "zgh": "ⵉ ⵓⵙⵓⵍⴼ ⵏ ⵓⵙⵉⵙⵏ, CNSS ⵜⵙⵓⵎⵔ ⴰⵏⵙⴰ demande.information@cnss.ma."
+        },
+        "source_id": "cnss-reclamation"
+      },
+      {
+        "text": {
+          "fr": "Pour une réclamation concernant les droits ou prestations d’un assuré ou ayant droit, utiliser l’espace privé MaCNSS, rubrique « Assistance et Réclamation ».",
+          "ar": "للشكايات المتعلقة بحقوق أو تعويضات المؤمن له أو ذوي الحقوق، استعمل الفضاء الخاص MaCNSS في قسم المساعدة والشكايات.",
+          "en": "For a complaint about the rights or benefits of an insured person or beneficiary, use the MaCNSS private area, section \"Assistance et Réclamation\".",
+          "zgh": "ⵉ ⵓⵛⵛⴽⴰⵢ ⵅⴼ ⵉⵣⵔⴼⴰⵏ ⵏⵖ ⵜⵉⵔⵎⵉⵜ ⵏ ⵓⵎⵙⵉⵙⵍⵉ ⵏⵖ ⵓⵎⵙⴳⴳⵯⴰⵙ, ⵙⵙⵎⵔⵙ ⴰⵏⵙⴰ ⵓⵙⵍⵉⵍⵓ MaCNSS, ⵜⴰⵙⵏⴰ \"Assistance et Réclamation\"."
+        },
+        "source_id": "cnss-reclamation"
+      },
+      {
+        "text": {
+          "fr": "En cas de retard, la page CNSS oriente vers le centre de relation client au 3939. Le délai de réponse dépend de la nature et de l’objet de la demande.",
+          "ar": "في حالة التأخر، توجه صفحة الصندوق إلى مركز الاتصال 3939. مدة الجواب مرتبطة بطبيعة الطلب وموضوعه.",
+          "en": "In case of delay, the CNSS page points to the customer relations centre on 3939. Response time depends on the nature and subject of the request.",
+          "zgh": "ⴳ ⵜⵉⵣⵉ ⵏ ⵓⵔⴰⵔⴰ, ⵜⴰⵙⵏⴰ CNSS ⵜⵙⵎⵓⵔⵔⵉ ⵖⵔ ⵓⵙⵉⵙⵏ ⵏ ⵉⵎⵙⴰⵢⵔⴰⵏ 3939. ⴰⵣⵣⴰⵢ ⵏ ⵓⵔⴰⵔⴰ ⵉⵎⵙⴰⵙⴰ ⴷ ⵜⵉⵏⴰⵡⵜ ⴷ ⵓⵙⵏⵜⵍ ⵏ ⵓⵙⵓⵍⴼ."
+        },
+        "source_id": "cnss-reclamation"
+      }
+    ],
+    "limits": {
+      "fr": "Aucune réclamation n’est déposée ici. Ne communiquez jamais votre mot de passe ou code MaCNSS. Une prise en charge ne garantit ni réponse ni résolution sous 48 heures.",
+      "ar": "لا يتم إيداع أي شكاية هنا. لا تشارك كلمة المرور أو رمز MaCNSS. التكفل بالطلب لا يضمن الجواب أو الحل خلال 48 ساعة.",
+      "en": "No complaint is filed here. Never share your MaCNSS password or code. Acknowledgment does not guarantee a reply or resolution within 48 hours.",
+      "zgh": "ⵓⵔ ⵉⵜⵜⵓⵙⵓⴳⵓⵔ ⵓⵛⵛⴽⴰⵢ ⴳ ⵉⵏⵏ. ⴰⴷ ⵜⴰⵡⵙ ⵜⴰⴳⵓⵔⵉ ⵜⴰⵣⵣⵓⵔⴰⵏⵜ ⵏⵖ ⵓⴽⵓⴷ MaCNSS. ⴰⵙⵇⴱⵉⵍ ⵓⵔ ⵉⴳⵉ ⵜⴰⵎⴰⵏⵜ ⵏ ⵓⵔⴰⵔⴰ ⵏⵖ ⵓⵙⴳⵎⵎⵉⴷ ⴳ 48 ⵙⴰⵄⵜ."
+    },
+    "sources": [
+      {
+        "id": "cnss-reclamation",
+        "title": "CNSS — Réclamation",
+        "url": "https://www.cnss.ma/fr/reclamation",
+        "checked_on": "2026-12-16",
+        "excerpt": "Pour toute réclamation concernant vos droits ou prestations, accédez à votre Espace Privé via l’application mobile /portail MaCNSS, puis allez dans la rubrique « Assistance et Réclamation ». […] En cas de retard, merci de contacter notre centre de relation client au 3939. […] le délai de réponse est en fonction de la nature et de l’objet de la réclamation."
+      }
+    ]
+  },
+  {
+    "id": "asd-demande",
+    "version": "2026-12-17.1",
+    "category": "social",
+    "institution": "ANSS",
+    "title": {
+      "fr": "Préparer une demande d’aide sociale directe",
+      "ar": "الاستعداد لطلب الدعم الاجتماعي المباشر",
+      "en": "Prepare a direct social assistance application",
+      "zgh": "ⵙⵙⴳⵎ ⴰⵙⵓⵍⴼ ⵏ ⵜⵎⵔⵉⵜ ⵜⴰⵏⴰⵎⵓⵏⵜ ⵜⴰⵙⵔⵉⵔⵜ"
+    },
+    "summary": {
+      "fr": "Comprendre les trois étapes officielles : RNP, RSU, puis demande sur le portail ASD si l’indice atteint le seuil.",
+      "ar": "فهم المراحل الثلاث الرسمية: السجل الوطني للسكان، ثم السجل الاجتماعي الموحد، ثم إيداع الطلب على بوابة الدعم إذا بلغ المؤشر العتبة المحددة.",
+      "en": "Understand the three official steps: RNP, RSU, then an application on the ASD portal if the score reaches the threshold.",
+      "zgh": "ⴼⵀⵎ ⵜⵉⵔⴳⵉⵏ ⵜⵉⵎⴰⵙⵙⴰⵏⵉⵏ ⴽⵕⴰⴹ: RNP, RSU, ⵓⵔ ⵜⵙⵓⴳⵓⵔ ⴰⵙⵓⵍⴼ ⴳ ⵓⵙⴳⵔ ASD ⵉⴳ ⵓⵙⵎⵉⵍ ⵉⵍⵃⴰⵇ ⴰⵜⵔⵉⴳ."
+    },
+    "keywords": [
+      "aide sociale",
+      "aides sociales",
+      "asd",
+      "anss",
+      "دعم اجتماعي",
+      "الدعم الاجتماعي المباشر",
+      "مؤشر"
+    ],
+    "steps": [
+      {
+        "text": {
+          "fr": "Inscrire chaque membre du ménage au RNP pour obtenir un IDCS, puis retirer l’identifiant au Centre de Services aux Citoyens.",
+          "ar": "تسجيل كل فرد من أفراد الأسرة في السجل الوطني للسكان للحصول على المعرّف الرقمي المدني والاجتماعي، ثم استلامه بمركز خدمات المواطنين.",
+          "en": "Register every household member with the RNP to obtain an IDCS, then collect the identifier at the Citizen Services Centre.",
+          "zgh": "ⵙⵙⵏⵜⵎ ⴽⵓ ⵓⴳⵎⴰⴹ ⵏ ⵜⴰⴷⴷⴰⵔⵜ ⴳ RNP ⴰⴷ ⵜⴰⵖⵓⵍⵜ IDCS, ⵓⵔ ⵜⴰⵖⵓⵍⵜ ⵓⵙⵎⵓⵜⵜⴳ ⴳ ⵓⵙⴳⵔ ⵏ ⵉⵎⴰⵙⵙⴰⵏⵏ."
+        },
+        "source_id": "anss-asd"
+      },
+      {
+        "text": {
+          "fr": "Créer le compte du ménage sur le RSU et valider les informations demandées pour obtenir un indice socio-économique.",
+          "ar": "إنشاء حساب الأسرة في السجل الاجتماعي الموحد وتأكيد المعلومات المطلوبة للحصول على المؤشر الاجتماعي والاقتصادي.",
+          "en": "Create the household account on the RSU and validate the requested information to obtain a socio-economic score.",
+          "zgh": "ⵙⵏⵓⵍⴼⵓ ⴰⵎⵉⴹⴰⵏ ⵏ ⵜⴰⴷⴷⴰⵔⵜ ⴳ RSU ⴷ ⵙⵙⵏⵜⵎ ⵉⵏⵖⵎⵉⵙⵏ ⵉⵜⵜⵓⵙⵓⵜⵔⵏ ⴰⴷ ⵜⴰⵖⵓⵍⵜ ⵓⵙⵎⵉⵍ ⴰⵏⴰⵎⵓⵏ ⴰⴷⵉⵎⵙⴰⵏ."
+        },
+        "source_id": "anss-asd"
+      },
+      {
+        "text": {
+          "fr": "Si l’indice est inférieur ou égal au seuil indiqué par l’ANSS (9,743001), déposer la demande sur asd.ma. Un récépissé est généré automatiquement.",
+          "ar": "إذا كان المؤشر أقل من أو يساوي العتبة المعلنة من الوكالة (9,743001)، يمكن إيداع طلب الدعم على بوابة asd.ma، حيث يُنشأ وصل تلقائياً.",
+          "en": "If the score is less than or equal to the threshold set by the ANSS (9.743001), submit the application on asd.ma. A receipt is generated automatically.",
+          "zgh": "ⵉⴳ ⵓⵙⵎⵉⵍ ⵉⴳⵏ ⵏⵖ ⵉⴳ ⴷⴷⴰⵡ ⵏ ⵓⵜⵔⵉⴳ ⵉⵙⵙⵏⵜⵎⵏ ANSS (9,743001), ⵙⵓⴳⵓⵔ ⴰⵙⵓⵍⴼ ⴳ asd.ma. ⴰⵔⵎⵉⵥ ⵉⵜⵜⵓⵙⴽⴰⵔ ⵙ ⵓⵎⴰⵜⴰ."
+        },
+        "source_id": "anss-asd"
+      },
+      {
+        "text": {
+          "fr": "L’ANSS indique un traitement moyen d’environ 30 jours. Ce délai n’est pas une garantie de décision.",
+          "ar": "تشير الوكالة إلى مدة معالجة متوسطة تناهز 30 يوماً. هذه المدة ليست ضماناً للقرار.",
+          "en": "The ANSS states an average processing time of about 30 days. This delay is not a guarantee of a decision.",
+          "zgh": "ANSS ⵜⵙⵎⴰⵍ ⴰⵙⵙⵉⴳⵣ ⴰⵎⵎⴰⵙ ⵏ 30 ⵡⴰⵙⵙ. ⴰⵣⵣⴰⵢ ⴰⴷ ⵓⵔ ⵉⴳⵉ ⵜⴰⵎⴰⵏⵜ ⵏ ⵓⵙⵎⴳⵔⴷ."
+        },
+        "source_id": "anss-asd"
+      }
+    ],
+    "limits": {
+      "fr": "Cette fiche ne calcule pas l’indice, ne vérifie pas l’éligibilité et ne dépose aucune demande. Le seuil et les conditions doivent être revérifiés sur le site de l’ANSS.",
+      "ar": "هذه الصفحة لا تحسب المؤشر ولا تتحقق من الأهلية ولا تودع أي طلب. يجب التحقق من العتبة والشروط مجدداً على موقع الوكالة.",
+      "en": "This page does not calculate the score, check eligibility or submit any application. The threshold and conditions must be rechecked on the ANSS website.",
+      "zgh": "ⵜⴰⵙⵏⴰ ⴰⴷ ⵓⵔ ⵜⵙⵉⵙⵏ ⵓⵙⵎⵉⵍ, ⵓⵔ ⵜⵙⵙⵏⵜⵎ ⵜⵎⵓⵔⵜ ⴷ ⵓⵔ ⵜⵙⵓⴳⵓⵔ ⴰⵙⵓⵍⴼ. ⴰⵜⵔⵉⴳ ⴷ ⵜⵉⵡⵜⵜⵉⵍⴰⵜⵉⵏ ⵉⵍⵍⴰ ⴰⴷ ⵜⵜⵓⵙⵙⵏⵜⵎⵏ ⴳ ⵓⵙⴳⵔ ⵏ ANSS."
+    },
+    "sources": [
+      {
+        "id": "anss-asd",
+        "title": "ANSS — Étapes de demande de bénéfice",
+        "url": "https://anss.gov.ma/fr/etapes-de-demande-de-benefice",
+        "checked_on": "2026-12-17",
+        "excerpt": "Pour bénéficier des aides sociales directes, suivez ces trois étapes simples : […] S’inscrire au Registre National de la Population (RNP) […] S’inscrire au Registre Social Unifié (RSU) […] Si l’indice socio-économique obtenu est inférieur ou égal au seuil d’éligibilité fixé à 9,743001, la demande d’Aides Sociales Directes peut être déposée. […] Le traitement du dossier nécessite en moyenne 30 jours."
+      }
+    ]
+  },
+  {
+    "id": "rsu-inscription",
+    "version": "2026-12-17.1",
+    "category": "social",
+    "institution": "RSU",
+    "title": {
+      "fr": "Inscrire mon ménage au registre social unifié",
+      "ar": "تسجيل أسرتي في السجل الاجتماعي الموحد",
+      "en": "Register my household in the unified social register",
+      "zgh": "ⵙⵙⵏⵜⵎ ⵜⴰⴷⴷⴰⵔⵜ ⵉⵏⵓ ⴳ ⵓⵙⵓⴳⴳⴰⵙ ⴰⵏⴰⵎⵓⵏ ⴰⵎⵢⴰⵏⴰⵡ"
+    },
+    "summary": {
+      "fr": "Comprendre l’inscription gratuite du ménage au RSU et le rôle de l’identifiant digital civil et social.",
+      "ar": "فهم التسجيل المجاني للأسرة في السجل الاجتماعي الموحد ودور المعرّف الرقمي المدني والاجتماعي.",
+      "en": "Understand the free household registration in the RSU and the role of the digital civil and social identifier.",
+      "zgh": "ⴼⵀⵎ ⴰⵙⵙⵏⵜⵎ ⴰⴼⴰⵢⴷⴰⵏ ⵏ ⵜⴰⴷⴷⴰⵔⵜ ⴳ RSU ⴷ ⵜⵎⵢⴰⵡⴰⵙⵜ ⵏ ⵓⵙⵎⵓⵜⵜⴳ ⴰⴷⵉⵎⵙⴰⵏ ⴷ ⵓⵏⴰⵎⵓⵏ."
+    },
+    "keywords": [
+      "rsu",
+      "registre social",
+      "السجل الاجتماعي الموحد",
+      "idcs",
+      "المعرّف الرقمي"
+    ],
+    "steps": [
+      {
+        "text": {
+          "fr": "Obtenir un identifiant digital civil et social (IDCS) pour chaque membre du ménage auprès du RNP.",
+          "ar": "الحصول على المعرّف الرقمي المدني والاجتماعي لكل فرد من أفراد الأسرة عبر السجل الوطني للسكان.",
+          "en": "Obtain a digital civil and social identifier (IDCS) for each household member from the RNP.",
+          "zgh": "ⴰⵖ ⵓⵙⵎⵓⵜⵜⴳ ⴰⴷⵉⵎⵙⴰⵏ ⴷ ⵓⵏⴰⵎⵓⵏ (IDCS) ⵉ ⴽⵓ ⵓⴳⵎⴰⴹ ⵏ ⵜⴰⴷⴷⴰⵔⵜ ⵙⵖⵓⵔ RNP."
+        },
+        "source_id": "rsu-procedure"
+      },
+      {
+        "text": {
+          "fr": "Créer le compte du ménage sur le portail RSU.",
+          "ar": "إنشاء حساب الأسرة على بوابة السجل الاجتماعي الموحد.",
+          "en": "Create the household account on the RSU portal.",
+          "zgh": "ⵙⵏⵓⵍⴼⵓ ⴰⵎⵉⴹⴰⵏ ⵏ ⵜⴰⴷⴷⴰⵔⵜ ⴳ ⵓⵙⴳⵔ RSU."
+        },
+        "source_id": "rsu-procedure"
+      },
+      {
+        "text": {
+          "fr": "Remplir le formulaire d’inscription et valider la demande.",
+          "ar": "ملء استمارة التسجيل وتأكيد الطلب.",
+          "en": "Fill in the registration form and validate the application.",
+          "zgh": "ⵛⵛⴰⵔ ⵜⴰⴼⵔⴽⵜ ⵏ ⵓⵙⵙⵏⵜⵎ ⴷ ⵙⵙⵏⵜⵎ ⴰⵙⵓⵍⴼ."
+        },
+        "source_id": "rsu-procedure"
+      },
+      {
+        "text": {
+          "fr": "En cas de difficulté d’authentification ou d’inscription, utiliser le formulaire de contact ou le suivi d’une demande de support du RSU.",
+          "ar": "عند وجود مشكل في المصادقة أو التسجيل، استعمال نموذج الاتصال أو تتبع طلب الدعم في البوابة.",
+          "en": "If you have trouble signing in or registering, use the contact form or the RSU support request tracking.",
+          "zgh": "ⵉⴳ ⵜⵍⵍⴰ ⵜⵎⵓⵔⵜ ⴳ ⵓⵙⵓⵍⴼ ⵏⵖ ⴳ ⵓⵙⵙⵏⵜⵎ, ⵙⵙⵎⵔⵙ ⵜⴰⴼⵔⴽⵜ ⵏ ⵓⵎⵢⴰⵡⴰⴹ ⵏⵖ ⵓⵎⵓⵙⵙⵓ ⵏ ⵓⵙⵓⵜⵔ ⵏ ⵜⵎⴰⵡⴰⵙⵜ ⵏ RSU."
+        },
+        "source_id": "rsu-procedure"
+      }
+    ],
+    "limits": {
+      "fr": "Aucun compte n’est créé et aucun indice n’est calculé ici. La page officielle décrit une inscription gratuite et ouverte en permanence.",
+      "ar": "لا يتم هنا إنشاء حساب ولا حساب أي مؤشر. تصف الصفحة الرسمية تسجيلاً مجانياً ومفتوحاً بصفة دائمة.",
+      "en": "No account is created and no score is calculated here. The official page describes a free registration open at all times.",
+      "zgh": "ⵓⵔ ⵉⵜⵜⵓⵙⴽⴰⵔ ⵓⵎⵉⴹⴰⵏ ⴷ ⵓⵔ ⵉⵜⵜⵓⵙⵉⵙⵏ ⵓⵙⵎⵉⵍ ⴳ ⵉⵏⵏ. ⵜⴰⵙⵏⴰ ⵜⴰⵎⴰⵙⵙⴰⵏⵜ ⵜⵙⴳⵍ ⴰⵙⵙⵏⵜⵎ ⴰⴼⴰⵢⴷⴰⵏ ⴷ ⵉⵍⵍⴰ ⴷⵉⵎⴰ."
+    },
+    "sources": [
+      {
+        "id": "rsu-procedure",
+        "title": "RSU — Registre social unifié",
+        "url": "https://www.rsu.ma/",
+        "checked_on": "2026-12-17",
+        "excerpt": "Le Registre Social Unifié est un système d’information national qui permet aux programmes d’appui social de déterminer l’éligibilité des ménages selon des critères socio-économiques objectifs. L’inscription des ménages est gratuite et sera ouverte en permanence. […] Pour inscrire le ménage au Registre Social Unifié, chaque membre du ménage devrait posséder un Identifiant Digital Civil et Social."
+      }
+    ]
+  },
+  {
+    "id": "chikaya-national",
+    "version": "2026-12-17.1",
+    "category": "reclamation",
+    "institution": "Chikaya",
+    "title": {
+      "fr": "Déposer une réclamation sur le portail national",
+      "ar": "تقديم شكاية عبر البوابة الوطنية",
+      "en": "File a complaint on the national portal",
+      "zgh": "ⵙⵓⴳⵓⵔ ⴰⵛⵛⴽⴰⵢ ⴳ ⵓⵙⴳⵔ ⴰⵏⴰⵎⵓⵔ"
+    },
+    "summary": {
+      "fr": "Distinguer réclamation, observation et suggestion, puis suivre la demande sur Chikaya.",
+      "ar": "التمييز بين الشكاية والملاحظة والاقتراح، ثم تتبع الطلب عبر بوابة شكاية.",
+      "en": "Distinguish a complaint, an observation and a suggestion, then track the request on Chikaya.",
+      "zgh": "ⴱⴷⵔ ⴰⵛⵛⴽⴰⵢ, ⵜⴰⵎⴰⵢⵏⵜ ⴷ ⵜⵙⵓⵎⵔⵜ, ⵓⵔ ⵜⵙⵎⵓⵙⵙⵓ ⴰⵙⵓⵍⴼ ⴳ Chikaya."
+    },
+    "keywords": [
+      "chikaya",
+      "portail national",
+      "réclamation administrative",
+      "شكاية",
+      "ملاحظة",
+      "اقتراح"
+    ],
+    "steps": [
+      {
+        "text": {
+          "fr": "Choisir l’administration concernée.",
+          "ar": "اختيار الإدارة المعنية.",
+          "en": "Choose the administration concerned.",
+          "zgh": "ⵙⵜⵉ ⵜⴰⵎⴰⵡⴰⵙⵜ ⵉⵎⵙⴰⵙⴰⵏ."
+        },
+        "source_id": "chikaya-portail"
+      },
+      {
+        "text": {
+          "fr": "Saisir la demande : réclamation, observation ou suggestion.",
+          "ar": "كتابة الطلب: شكاية أو ملاحظة أو اقتراح.",
+          "en": "Enter the request: complaint, observation or suggestion.",
+          "zgh": "ⵙⴽⵜⵉ ⴰⵙⵓⵍⴼ: ⴰⵛⵛⴽⴰⵢ, ⵜⴰⵎⴰⵢⵏⵜ ⵏⵖ ⵜⵙⵓⵎⵔⵜ."
+        },
+        "source_id": "chikaya-portail"
+      },
+      {
+        "text": {
+          "fr": "Soumettre la demande et conserver le numéro permettant de suivre la réclamation.",
+          "ar": "إيداع الطلب والاحتفاظ بالرقم الذي يتيح تتبع الشكاية.",
+          "en": "Submit the request and keep the number used to track the complaint.",
+          "zgh": "ⵙⵓⴳⵓⵔ ⴰⵙⵓⵍⴼ ⴷ ⵃⴹⵓ ⵓⵟⵟⵓⵏ ⵉⵙⵙⵉⵏ ⴰⵎⵓⵙⵙⵓ ⵏ ⵓⵛⵛⴽⴰⵢ."
+        },
+        "source_id": "chikaya-portail"
+      },
+      {
+        "text": {
+          "fr": "Pour une aide téléphonique, le portail indique le 3737 depuis le Maroc et le +212 5 37 67 99 06 depuis l’étranger.",
+          "ar": "للمساعدة الهاتفية، تشير البوابة إلى الرقم 3737 من المغرب و+212 5 37 67 99 06 من الخارج.",
+          "en": "For phone assistance, the portal gives 3737 from Morocco and +212 5 37 67 99 06 from abroad.",
+          "zgh": "ⵉ ⵜⵎⴰⵡⴰⵙⵜ ⵙ ⵜⵉⵍⵉⴼⵓⵏ, ⵓⵙⴳⵔ ⵉⵙⵎⴰⵍ 3737 ⵙⵖⵓⵔ ⵍⵎⵖⵔⵉⴱ ⴷ +212 5 37 67 99 06 ⵙⵖⵓⵔ ⴱⵕⵕⴰ."
+        },
+        "source_id": "chikaya-portail"
+      }
+    ],
+    "limits": {
+      "fr": "Aucune réclamation n’est déposée ici. Ne transmettez pas de pièce d’identité dans cette page. Le délai de réponse dépend de l’administration concernée.",
+      "ar": "لا يتم إيداع أي شكاية هنا. لا ترسل وثائق هوية في هذه الصفحة. مدة الجواب ترجع إلى الإدارة المعنية.",
+      "en": "No complaint is filed here. Do not send any identity document on this page. Response time depends on the administration concerned.",
+      "zgh": "ⵓⵔ ⵉⵜⵜⵓⵙⵓⴳⵓⵔ ⵓⵛⵛⴽⴰⵢ ⴳ ⵉⵏⵏ. ⴰⴷ ⵜⴰⵡⵙ ⵜⴰⵎⵓⵔⵜ ⵏ ⵜⵓⵙⵙⵏⴰ ⴳ ⵜⴰⵙⵏⴰ ⴰⴷ. ⴰⵣⵣⴰⵢ ⵏ ⵓⵔⴰⵔⴰ ⵉⵎⵙⴰⵙⴰ ⴷ ⵜⵎⴰⵡⴰⵙⵜ ⵉⵎⵙⴰⵙⴰⵏ."
+    },
+    "sources": [
+      {
+        "id": "chikaya-portail",
+        "title": "Chikaya — Portail national des réclamations",
+        "url": "https://www.chikaya.ma/?lang=fr",
+        "checked_on": "2026-12-17",
+        "excerpt": "L’administration reçoit les réclamations des usagers par voie électronique via un portail créé par l’autorité gouvernementale responsable de la réforme de l’administration et de la fonction publique, nommé portail national des réclamations www.chikaya.ma. […] Choisissez l’administration concernée. Saisissez votre demande. Soumettez la demande."
+      }
+    ]
+  },
+  {
+    "id": "permis-conduire",
+    "version": "2026-12-17.1",
+    "category": "transport",
+    "institution": "NARSA",
+    "title": {
+      "fr": "Préparer mon permis de conduire (1re fois)",
+      "ar": "الاستعداد لاجتياز امتحان رخصة السياقة لأول مرة",
+      "en": "Prepare my driving licence (first time)",
+      "zgh": "ⵙⵙⴳⵎ ⵜⴰⵙⵔⴳⵉⵜ ⵏ ⵓⵙⵓⴷⵔ ⵉⵏⵓ (ⵜⴰⵎⵣⵡⴰⵔⵓⵜ)"
+    },
+    "summary": {
+      "fr": "Comprendre les étapes et les pièces demandées pour obtenir un permis de conduire, selon la NARSA.",
+      "ar": "فهم المراحل والوثائق المطلوبة للحصول على رخصة السياقة حسب الوكالة الوطنية للسلامة الطرقية.",
+      "en": "Understand the steps and documents required to obtain a driving licence, according to NARSA.",
+      "zgh": "ⴼⵀⵎ ⵜⵉⵔⴳⵉⵏ ⴷ ⵜⵎⵓⵔⴰ ⵉⵜⵜⵓⵙⵓⵜⵔⵏ ⴰⴷ ⵜⴰⵖⵓⵍⵜ ⵜⴰⵙⵔⴳⵉⵜ ⵏ ⵓⵙⵓⴷⵔ, ⵙⵖⵓⵔ NARSA."
+    },
+    "keywords": [
+      "permis de conduire",
+      "auto-école",
+      "narsa",
+      "رخصة السياقة",
+      "مدرسة تعليم السياقة"
+    ],
+    "steps": [
+      {
+        "text": {
+          "fr": "S’inscrire à l’examen via une auto-école agréée, suivre la formation et préparer le dossier administratif.",
+          "ar": "التسجيل في الامتحان عبر مدرسة لتعليم السياقة معتمدة، ومتابعة التكوين وتحضير الملف الإداري.",
+          "en": "Register for the exam through an approved driving school, take the training and prepare the administrative file.",
+          "zgh": "ⵙⵙⵏⵜⵎ ⴳ ⵓⵎⵢⴰⵡⴰⴹ ⵙ ⵜⵙⴳⵔⴰⵡⵜ ⵏ ⵜⵎⵔⵉⵜ ⵜⵜⵓⵙⵎⵓⵔⵜ, ⵍⵎⵎⴷ ⵜⴰⵙⵓⵔⵜ ⴷ ⵙⵙⴳⵎ ⴰⴼⴰⵢⵍ ⴰⵏⵎⵙⴰⵙⴰⵏ."
+        },
+        "source_id": "narsa-permis"
+      },
+      {
+        "text": {
+          "fr": "Passer les épreuves théoriques au centre d’immatriculation, puis les épreuves pratiques.",
+          "ar": "اجتياز الاختبار النظري بمركز التسجيل، ثم الاختبار التطبيقي.",
+          "en": "Take the theory tests at the registration centre, then the practical tests.",
+          "zgh": "ⵣⵔⵉ ⵉⵎⵢⴰⵡⴰⴹⵏ ⵉⵜⵔⵉⴳⴰⵏⵉⵏ ⴳ ⵓⵙⴳⵔ ⵏ ⵓⵙⵙⵏⵜⵎ, ⵓⵔ ⵜⵣⵔⵉ ⵉⵎⵢⴰⵡⴰⴹⵏ ⵉⵎⵙⵓⴳⴰⵏ."
+        },
+        "source_id": "narsa-permis"
+      },
+      {
+        "text": {
+          "fr": "En cas de réussite, un permis provisoire est délivré. Il est échangeable contre un permis définitif après 60 jours, sous réserve du respect des règles de conduite.",
+          "ar": "في حالة النجاح، تُسلّم رخصة مؤقتة قابلة للتبديل برخصة نهائية بعد 60 يوماً، مع احترام قواعد السياقة.",
+          "en": "If you pass, a provisional licence is issued. It can be exchanged for a final licence after 60 days, provided driving rules are respected.",
+          "zgh": "ⵉⴳ ⵜⵔⴱⵃ, ⵜⵉⵜⵜⵓⴼⴽⴰ ⵜⴰⵙⵔⴳⵉⵜ ⵜⴰⵎⵙⴽⵔⴰⵔⵜ. ⵜⵜⵓⵎⵢⴰⵡⴰⵙ ⴷ ⵜⴰⵙⵔⴳⵉⵜ ⵜⴰⵏⴳⴳⴰⵔⴰⵏⵜ ⴷⴼⴼⵉⵔ 60 ⵡⴰⵙⵙ, ⵙ ⵓⵙⵙⵏⵜⵎ ⵏ ⵉⵙⵔⵉⵜⵏ ⵏ ⵓⵙⵓⴷⵔ."
+        },
+        "source_id": "narsa-permis"
+      },
+      {
+        "text": {
+          "fr": "Préparer les pièces listées par la NARSA : imprimé signé, reçu de paiement, justificatif d’identité et de résidence, certificat médical de moins de 3 mois, attestation de fin de formation et deux photos 35 × 45 mm sur fond bleu.",
+          "ar": "تحضير الوثائق المذكورة من طرف الوكالة: استمارة موقعة، وصل الأداء، إثبات الهوية والإقامة، شهادة طبية أقل من 3 أشهر، شهادة نهاية التكوين، وصورتان 35 × 45 مم بخلفية زرقاء.",
+          "en": "Prepare the documents listed by NARSA: signed form, payment receipt, proof of identity and residence, medical certificate under 3 months old, training completion certificate and two 35 × 45 mm photos on a blue background.",
+          "zgh": "ⵙⵙⴳⵎ ⵜⵎⵓⵔⴰ ⵉⵙⵎⴰⵍ NARSA: ⵜⴰⴼⵔⴽⵜ ⵜⵜⵓⵙⵉⵏⵜ, ⴰⵔⵎⵉⵥ ⵏ ⵓⴼⵔⵓ, ⵓⵙⵙⵏⵜⵎ ⵏ ⵜⵓⵙⵙⵏⴰ ⴷ ⵜⵎⴷⵉⵔⵜ, ⴰⵙⴼⵔⴽⵉⵙ ⴰⴷⴷⴰⵍⴰⵏ ⵓⵏⴹ 3 ⵉⵢⵢⵉⵔⵏ, ⴰⵙⵙⵏⵜⵎ ⵏ ⵜⴳⴳⴰⵍⵜ ⵏ ⵜⵙⵓⵔⵜ ⴷ ⵙⵏⴰⵜ ⵜⵙⵓⵜⵍⵉⵏ 35 × 45 ⵎⵎ ⵅⴼ ⵓⵙⵍⵍⴰⵎ ⴰⵣⵣⴳⵯⴰⵖ."
+        },
+        "source_id": "narsa-permis"
+      }
+    ],
+    "limits": {
+      "fr": "Aucune inscription à l’examen ni aucun rendez-vous n’est réalisé ici. La NARSA indique des âges minimaux de 14 ans (AM), 16 ans (A1), 18 ans (A, B, EB) et 21 ans (C, EC, D, ED).",
+      "ar": "لا يتم هنا التسجيل في الامتحان ولا حجز موعد. تشير الوكالة إلى سن أدنى قدره 14 سنة (AM)، 16 سنة (A1)، 18 سنة (A وB وEB) و21 سنة (C وEC وD وED).",
+      "en": "No exam registration or appointment is made here. NARSA gives minimum ages of 14 (AM), 16 (A1), 18 (A, B, EB) and 21 (C, EC, D, ED).",
+      "zgh": "ⵓⵔ ⵉⵜⵜⵓⵙⵙⵏⵜⵎ ⵓⵙⵓⴷⵔ ⵏ ⵓⵎⵢⴰⵡⴰⴹ ⴷ ⵓⵔ ⵉⵜⵜⵓⵙⴽⴰⵔ ⵓⵎⵢⴰⵡⴰⴹ ⴳ ⵉⵏⵏ. NARSA ⵜⵙⵎⴰⵍ ⵜⵉⵙⵖⵓⵏⴰⵜ ⵜⵉⵣⵎⵎⴰⵔⵉⵏ ⵏ 14 ⵓⵙⴳⴳⵯⴰⵙ (AM), 16 (A1), 18 (A, B, EB) ⴷ 21 (C, EC, D, ED)."
+    },
+    "sources": [
+      {
+        "id": "narsa-permis",
+        "title": "NARSA — Permis de conduire",
+        "url": "https://khadamatnarsa.ma/fr/services/permis-de-conduire",
+        "checked_on": "2026-12-17",
+        "excerpt": "Le processus d’obtention du permis de conduire commence par l’inscription à l’examen via une auto-école, suivie par des sessions de formation et la préparation du dossier administratif. […] la délivrance d’un permis provisoire en cas de succès, échangeable contre un permis définitif après 60 jours, sous réserve du respect des règles de conduite."
+      }
+    ]
+  },
+  {
+    "id": "cnss-salarie",
+    "version": "2026-12-17.1",
+    "category": "travail",
+    "institution": "CNSS",
+    "title": {
+      "fr": "Comprendre l’immatriculation CNSS d’un salarié",
+      "ar": "فهم ترقيم الأجير لدى الصندوق الوطني للضمان الاجتماعي",
+      "en": "Understand CNSS registration for an employee",
+      "zgh": "ⴼⵀⵎ ⴰⵙⵙⵏⵜⵎ CNSS ⵏ ⵓⵎⵙⵓⴳⴳⵯⴰⵙ"
+    },
+    "summary": {
+      "fr": "Savoir qui fait la demande, à quoi sert le numéro d’immatriculation et comment activer son compte MaCNSS.",
+      "ar": "معرفة من يقدم الطلب، وفائدة رقم الترقيم، وكيفية تفعيل حساب MaCNSS.",
+      "en": "Know who applies, what the registration number is for and how to activate a MaCNSS account.",
+      "zgh": "ⵙⵙⵏ ⵎⵉ ⵉⵙⵓⵍⴼⵏ, ⵉⵎⵉ ⵉⵙⵙⵎⵔⵙ ⵓⵟⵟⵓⵏ ⵏ ⵓⵙⵙⵏⵜⵎ ⴷ ⵎⴰⵎⵏⴽ ⴰⴷ ⵜⵙⵔⵎⴷ ⴰⵎⵉⴹⴰⵏ MaCNSS."
+    },
+    "keywords": [
+      "immatriculation",
+      "employeur",
+      "macnss",
+      "ترقيم",
+      "المشغل",
+      "الأجير"
+    ],
+    "steps": [
+      {
+        "text": {
+          "fr": "L’employeur est tenu de demander l’immatriculation de ses salariés auprès de la CNSS.",
+          "ar": "المشغل ملزم بطلب ترقيم أجرائه لدى الصندوق الوطني للضمان الاجتماعي.",
+          "en": "The employer is required to apply for CNSS registration of its employees.",
+          "zgh": "ⴰⵎⵙⵡⴰⵔⵓ ⵉⵍⵍⴰ ⴼⵍⵍⴰⵙ ⴰⴷ ⵉⵙⵓⵍⴼ ⴰⵙⵙⵏⵜⵎ ⵏ ⵉⵎⵙⵓⴳⴳⵯⴰⵙⵏ ⵉⵙ ⵖⵔ CNSS."
+        },
+        "source_id": "cnss-immatriculation"
+      },
+      {
+        "text": {
+          "fr": "Le numéro unique identifie l’assuré, enregistre les déclarations de salaires et les périodes d’activité, et conditionne l’accès aux prestations.",
+          "ar": "الرقم الفريد يعرّف المؤمن له، ويسجل تصريحات الأجور وفترات النشاط، ويضمن الولوج إلى التعويضات.",
+          "en": "The unique number identifies the insured person, records wage declarations and periods of activity, and conditions access to benefits.",
+          "zgh": "ⵓⵟⵟⵓⵏ ⴰⵏⵉⵍⵉ ⵉⵙⵙⵏⵜⵎ ⴰⵎⵙⵉⵙⵍⵉ, ⵉⵙⵙⵏⵜⵎ ⵜⵉⵙⵏⵓⴼⵔⴰ ⵏ ⵜⵉⵣⵣⴰⵢ ⴷ ⵜⵉⵣⵉ ⵏ ⵜⵎⵢⴰⵡⴰⵙⵜ, ⴷ ⵉⵙⵔⵎⴷ ⴰⴷⴼⵍ ⵖⵔ ⵜⵉⵔⵎⵉⵜ."
+        },
+        "source_id": "cnss-immatriculation"
+      },
+      {
+        "text": {
+          "fr": "Le salarié peut activer son compte en ligne via le portail ou l’application MaCNSS.",
+          "ar": "يمكن للأجير تفعيل حسابه عبر بوابة أو تطبيق MaCNSS.",
+          "en": "The employee can activate the online account through the MaCNSS portal or app.",
+          "zgh": "ⴰⵎⵙⵓⴳⴳⵯⴰⵙ ⵉⵣⵎⵔ ⴰⴷ ⵉⵙⵔⵎⴷ ⴰⵎⵉⴹⴰⵏ ⴼ ⵓⵙⵓⴳⵔ ⵏⵖ ⴳ ⵓⵙⵙⵎⵔⵙ MaCNSS."
+        },
+        "source_id": "cnss-immatriculation"
+      },
+      {
+        "text": {
+          "fr": "Tout changement de situation civile, administrative ou familiale doit être signalé rapidement avec le formulaire 321-3-10 auprès de l’agence CNSS la plus proche.",
+          "ar": "يجب الإبلاغ عن كل تغيير في الوضع المدني أو الإداري أو العائلي باستعمال الاستمارة 321-3-10 لدى أقرب وكالة للصندوق.",
+          "en": "Any change in civil, administrative or family status must be reported quickly using form 321-3-10 at the nearest CNSS agency.",
+          "zgh": "ⴽⵓ ⴰⵙⵏⴼⵍ ⴳ ⵜⵓⴷⵔⵜ ⵜⴰⵏⵎⵙⴰⵙⴰⵏⵜ, ⵜⴰⵏⵎⵙⴰⵙⴰⵏⵜ ⵏⵖ ⵜⴰⵏⵙⴰⵏⵜ ⵉⵍⵍⴰ ⴼⵍⵍⴰⵙ ⴰⴷ ⵜⵜⵓⵙⵙⵏ ⵙ ⵜⴰⵣⵣⵍⴰ ⵙ ⵜⴼⵔⴽⵜ 321-3-10 ⵖⵔ ⵜⵙⴳⵔⴰⵡⵜ CNSS ⵜⴰⵎⴰⵜⴰⵢⵜ."
+        },
+        "source_id": "cnss-immatriculation"
+      }
+    ],
+    "limits": {
+      "fr": "Aucune immatriculation n’est réalisée ici : la demande relève de l’employeur. Ne communiquez jamais votre mot de passe ou code MaCNSS.",
+      "ar": "لا يتم هنا أي ترقيم: الطلب من مسؤولية المشغل. لا تشارك كلمة المرور أو رمز MaCNSS.",
+      "en": "No registration is performed here: the application is the employer's responsibility. Never share your MaCNSS password or code.",
+      "zgh": "ⵓⵔ ⵉⵜⵜⵓⵙⵙⵏⵜⵎ ⵓⵙⵙⵏⵜⵎ ⴳ ⵉⵏⵏ: ⴰⵙⵓⵍⴼ ⵉⴳⴰ ⵏ ⵓⵎⵙⵡⴰⵔⵓ. ⴰⴷ ⵜⴰⵡⵙ ⵜⴰⴳⵓⵔⵉ ⵜⴰⵣⵣⵓⵔⴰⵏⵜ ⵏⵖ ⵓⴽⵓⴷ MaCNSS."
+    },
+    "sources": [
+      {
+        "id": "cnss-immatriculation",
+        "title": "CNSS — Immatriculation du salarié",
+        "url": "https://www.cnss.ma/fr/assure/salarie/informations-generales/immatriculation",
+        "checked_on": "2026-12-17",
+        "excerpt": "L’immatriculation représente l’opération d’identification des salariés par la CNSS, à travers l’attribution d’un numéro d’immatriculation unique. […] Conformément à la réglementation en vigueur, l’employeur est tenu de procéder à l’immatriculation de ses salariés en effectuant une demande auprès de la CNSS."
+      }
+    ]
+  },
+  {
+    "id": "amo-salarie",
+    "version": "2026-12-17.1",
+    "category": "sante",
+    "institution": "CNSS",
+    "title": {
+      "fr": "Comprendre l’ouverture de droit AMO salarié",
+      "ar": "فهم فتح الحق في التأمين الإجباري عن المرض للأجراء",
+      "en": "Understand when AMO employee cover starts",
+      "zgh": "ⴼⵀⵎ ⵜⴰⵍⵍⴰⵙⵜ ⵏ ⵓⵣⵔⴼ AMO ⴰⵎⵙⵓⴳⴳⵯⴰⵙ"
+    },
+    "summary": {
+      "fr": "Vérifier la période de stage et les personnes couvertes, sans calculer ni confirmer ses droits.",
+      "ar": "التحقق من مدة التربص والأشخاص المشمولين، دون حساب الحقوق أو تأكيدها.",
+      "en": "Check the qualifying period and the people covered, without calculating or confirming rights.",
+      "zgh": "ⵙⵙⵏⵜⵎ ⴰⵣⵣⴰⵢ ⵏ ⵓⵙⵔⴳⵉ ⴷ ⵉⵎⴷⴰⵏⵏ ⵉⵜⵜⵓⵃⴹⴰⵏ, ⴱⵍⴰ ⴰⵙⵉⵙⵏ ⵏⵖ ⴰⵙⵙⵏⵜⵎ ⵏ ⵉⵣⵔⴼⴰⵏ."
+    },
+    "keywords": [
+      "amo salarié",
+      "amo",
+      "54 jours",
+      "الأجراء",
+      "التأمين الإجباري عن المرض"
+    ],
+    "steps": [
+      {
+        "text": {
+          "fr": "L’AMO salarié est gérée par la CNSS. Le droit s’ouvre après 54 jours de stage, consécutifs ou non, sur une période de référence de 6 mois, avec des déclarations régulières et le versement effectif des cotisations.",
+          "ar": "التأمين الإجباري عن المرض للأجراء يديره الصندوق الوطني للضمان الاجتماعي. يُفتح الحق بعد 54 يوماً من التربص، متتالية أو متفرقة، خلال 6 أشهر، مع تصريحات نظامية وأداء فعلي للاشتراكات.",
+          "en": "AMO employee cover is managed by the CNSS. Cover starts after 54 days of qualifying period, consecutive or not, over a 6-month reference period, with regular declarations and actual payment of contributions.",
+          "zgh": "AMO ⴰⵎⵙⵓⴳⴳⵯⴰⵙ ⵜⵜⵓⵙⵡⴰⵔⵉⵜ ⵙ CNSS. ⴰⵣⵔⴼ ⵉⵍⵍⴰ ⴷⴼⴼⵉⵔ 54 ⵡⴰⵙⵙ ⵏ ⵓⵙⵔⴳⵉ, ⴷⵉⵎⴰ ⵏⵖ ⵓⵔ ⴷⵉⵎⴰ, ⴳ ⵓⵣⵣⴰⵢ ⵏ ⵓⵙⵙⵏⵜⵎ ⵏ 6 ⵉⵢⵢⵉⵔⵏ, ⵙ ⵜⵙⵏⵓⴼⵔⴰ ⵜⵉⵎⵙⴰⵙⴰⵏⵉⵏ ⴷ ⵓⴼⴽⴰ ⴰⵎⴰⵜⴰⵢ ⵏ ⵜⵉⵔⵎⵉⵜ."
+        },
+        "source_id": "cnss-amo-salarie"
+      },
+      {
+        "text": {
+          "fr": "Le droit reste garanti en cas de cessation d’activité pendant 6 mois.",
+          "ar": "يبقى الحق مضموناً في حالة توقف النشاط لمدة 6 أشهر.",
+          "en": "Cover remains guaranteed for 6 months after activity stops.",
+          "zgh": "ⴰⵣⵔⴼ ⵉⵇⵇⵉⵎ ⵉⵃⴹⴰ ⵉⴳ ⵜⵇⵇⵏ ⵜⵎⵢⴰⵡⴰⵙⵜ 6 ⵉⵢⵢⵉⵔⵏ."
+        },
+        "source_id": "cnss-amo-salarie"
+      },
+      {
+        "text": {
+          "fr": "Sont couverts, sous condition de ne pas bénéficier d’une couverture équivalente : le ou les conjoints, les enfants à charge de 21 ans au plus, les enfants non mariés de 26 ans au plus poursuivant des études supérieures et les enfants en situation de handicap sans limite d’âge.",
+          "ar": "يشمل التغطية، بشرط عدم التوفر على تغطية مكافئة: الزوج أو الأزواج، الأبناء المكفولون حتى 21 سنة، الأبناء غير المتزوجين حتى 26 سنة المتابعين للتعليم العالي، والأبناء في وضعية إعاقة دون حد للسن.",
+          "en": "Covered, provided they do not have equivalent cover: the spouse(s), dependent children aged 21 or under, unmarried children aged 26 or under in higher education, and children with a disability with no age limit.",
+          "zgh": "ⵜⵜⵓⵃⴹⴰⵏ, ⵙ ⵜⵡⵜⵜⵉⵍⴰ ⵏ ⵓⵔ ⵜⵍⵍⵉ ⵜⴰⵎⵙⴽⵜ ⵜⴰⵎⵙⴰⵙⴰⵏⵜ: ⵉⵎⵙⴳⴷⴰⵢ (ⵉⵎⵙⴳⴷⴰⵢⵏ), ⵉⵔⴱⴱⴰ ⵉⵜⵜⵓⵃⴹⴰⵏ ⵓⵏⴹ 21 ⵓⵙⴳⴳⵯⴰⵙ, ⵉⵔⴱⴱⴰ ⵓⵔ ⵉⵜⵜⵓⵙⵔⴳⵏ ⵓⵏⴹ 26 ⵓⵙⴳⴳⵯⴰⵙ ⵉⵜⵜⵓⵙⵍⵎⴰⴷⵏ ⴳ ⵜⵙⴷⴰⵡⵉⵜ, ⴷ ⵉⵔⴱⴱⴰ ⵉⵍⵍⴰⵏ ⴳ ⵜⵎⵓⵔⵜ ⵏ ⵓⵎⵓⴷⴷⵓ ⴱⵍⴰ ⵜⵉⵍⵉⵙⵜ ⵏ ⵓⵙⴳⴳⵯⴰⵙ."
+        },
+        "source_id": "cnss-amo-salarie"
+      }
+    ],
+    "limits": {
+      "fr": "Aucune période de 54 jours n’est calculée et aucun droit n’est confirmé ici. Consultez la CNSS pour votre situation personnelle.",
+      "ar": "لا يتم هنا حساب مدة 54 يوماً ولا تأكيد أي حق. راجع الصندوق لحالتك الشخصية.",
+      "en": "No 54-day period is calculated and no right is confirmed here. Check with the CNSS for your personal situation.",
+      "zgh": "ⵓⵔ ⵉⵜⵜⵓⵙⵉⵙⵏ ⵓⵣⵣⴰⵢ ⵏ 54 ⵡⴰⵙⵙ ⴷ ⵓⵔ ⵉⵜⵜⵓⵙⵙⵏⵜⵎ ⵓⵣⵔⴼ ⴳ ⵉⵏⵏ. ⵙⵙⵏ ⵖⵔ CNSS ⵅⴼ ⵜⵓⴷⵔⵜ ⵏⴽ ⵜⴰⵏⵉⵎⴰⵏⵜ."
+    },
+    "sources": [
+      {
+        "id": "cnss-amo-salarie",
+        "title": "CNSS — AMO salarié, informations générales",
+        "url": "https://www.cnss.ma/fr/assure/salarie/amo/informations-generale-amo",
+        "checked_on": "2026-12-17",
+        "excerpt": "L’ouverture du droit à l’Assurance Maladie Obligatoire (AMO) est subordonnée à la justification d’une période de stage de 54 jours, consécutifs ou non, au cours d’une période de référence de 6 mois. […] Le droit à l’AMO demeure garanti en cas de cessation d’activité pendant une période de 6 mois."
+      }
+    ]
+  },
+  {
+    "id": "cnie-demande",
+    "version": "2026-12-17.1",
+    "category": "identite",
+    "institution": "DGSN",
+    "title": {
+      "fr": "Demander ma carte nationale d'identité (CNIE)",
+      "ar": "طلب بطاقة التعريف الوطنية الإلكترونية (CNIE)",
+      "en": "Apply for my national identity card (CNIE)",
+      "zgh": "ⵙⵓⵍⴼ ⵜⴰⵎⵓⵔⵜ ⵏⵜ ⵜⴰⵏⴰⵎⵓⵔⵜ ⵏ ⵜⵓⵙⵙⵏⴰ (CNIE)"
+    },
+    "summary": {
+      "fr": "Comprendre les étapes pour obtenir ou renouveler une CNIE : préinscription, dépôt au bureau et retrait du récépissé.",
+      "ar": "فهم الخطوات للحصول على بطاقة التعريف الوطنية أو تجديدها: التسجيل المسبق، الإيداع بالمكتب، واستلام الوصل.",
+      "en": "Understand the steps to obtain or renew a CNIE: pre-registration, filing at the office and collecting the receipt.",
+      "zgh": "ⴼⵀⵎ ⵜⵉⵔⴳⵉⵏ ⴰⴷ ⵜⴰⵖⵓⵍⵜ ⵏⵖ ⵜⵙⵎⵔⵙ ⵜⴰⵎⵓⵔⵜ CNIE: ⴰⵣⵎⵎⴻⵎ, ⴰⵙⵓⴳⵓⵔ ⴳ ⵓⵙⴳⵔ ⴷ ⵓⵃⴹⵓ ⵏ ⵓⵔⵎⵉⵥ."
+    },
+    "keywords": [
+      "carte d'identité",
+      "CNIE",
+      "dgsn",
+      "بطاقة التعريف",
+      "الهوية",
+      "تجديد"
+    ],
+    "steps": [
+      {
+        "text": {
+          "fr": "Effectuer la préinscription sur le portail officiel de la DGSN et choisir le bureau de proximité.",
+          "ar": "القيام بالتسجيل المسبق على البوابة الرسمية للمديرية العامة للأمن الوطني واختيار المكتب القريب.",
+          "en": "Complete the pre-registration on the official DGSN portal and choose your local office.",
+          "zgh": "ⵙⴽⵔ ⴰⵣⵎⵎⴻⵎ ⴳ ⵓⵙⴳⵔ ⴰⵎⴰⵙⵙⴰⵏ ⵏ DGSN ⴷ ⵙⵜⵉ ⴰⵙⴳⵔ ⴰⵜⵔⴰⵔ."
+        },
+        "source_id": "dgsn-cnie"
+      },
+      {
+        "text": {
+          "fr": "Déposer le dossier avec les pièces : ancienne CNIE, extrait d'acte de naissance et justificatif de domicile.",
+          "ar": "إيداع الملف مع الوثائق: البطاقة السابقة، نسخة من رسم الولادة ووثيقة إثبات السكن.",
+          "en": "Submit the file with the documents: old CNIE, birth certificate extract and proof of residence.",
+          "zgh": "ⵙⵓⴳⵓⵔ ⴰⴼⴰⵢⵍ ⵙ ⵜⵎⵓⵔⴰ: CNIE ⵜⴰⵣⴰⵢⵔⴰⵏⵜ, ⴰⵔⵎⵉⵥ ⵏ ⵜⵓⵙⵙⵏⴰ ⵏ ⵜⵍⴰⵍⵉⵜ ⴷ ⵓⵙⵙⵏⵜⵎ ⵏ ⵜⵎⴷⵉⵔⵜ."
+        },
+        "source_id": "dgsn-cnie"
+      },
+      {
+        "text": {
+          "fr": "Conserver le récépissé pour retirer la CNIE à sa mise à disposition.",
+          "ar": "الاحتفاظ بالوصل لاستلام البطاقة عند توفرها.",
+          "en": "Keep the receipt to collect the CNIE when it is ready.",
+          "zgh": "ⵃⴹⵓ ⴰⵔⵎⵉⵥ ⴰⴷ ⵜⴰⵖⵓⵍⵜ CNIE ⵎⵉ ⵜⵍⵍⴰ."
+        },
+        "source_id": "dgsn-cnie"
+      }
+    ],
+    "limits": {
+      "fr": "Aucune demande n'est déposée ici. Les pièces et délais sont à vérifier sur le portail de la DGSN.",
+      "ar": "لا يتم تقديم أي طلب هنا. الوثائق والمهل يجب التحقق منها على بوابة المديرية.",
+      "en": "No application is filed here. Documents and delays must be checked on the DGSN portal.",
+      "zgh": "ⵓⵔ ⵉⵜⵜⵓⵙⵓⴳⵓⵔ ⵓⵙⵓⵍⴼ ⴳ ⵉⵏⵏ. ⵜⵎⵓⵔⴰ ⴷ ⵉⵣⵣⴰⵢⵏ ⵉⵍⵍⴰ ⴰⴷ ⵜⵜⵓⵙⵙⵏⵜⵎⵏ ⴳ ⵓⵙⴳⵔ ⵏ DGSN."
+    },
+    "sources": [
+      {
+        "id": "dgsn-cnie",
+        "title": "DGSN — Carte nationale d'identité électronique",
+        "url": "https://www.dgsn.gov.ma/fr/cnie",
+        "checked_on": "2026-12-17",
+        "excerpt": "La préinscription en ligne pour la CNIE s'effectue sur le portail de la DGSN. Le dépôt se fait au bureau de proximité muni des pièces requises."
+      }
+    ]
+  },
+  {
+    "id": "extrait-naissance",
+    "version": "2026-12-17.1",
+    "category": "identite",
+    "institution": "État civil",
+    "title": {
+      "fr": "Demander un extrait d'acte de naissance",
+      "ar": "طلب نسخة من رسم الولادة",
+      "en": "Request a birth certificate extract",
+      "zgh": "ⵙⵓⵍⴼ ⴰⵔⵎⵉⵥ ⵏ ⵜⵓⵙⵙⵏⴰ ⵏ ⵜⵍⴰⵍⵉⵜ"
+    },
+    "summary": {
+      "fr": "Comprendre la demande d'extrait d'acte de naissance auprès des services d'état civil, en ligne ou au guichet.",
+      "ar": "فهم طلب نسخة من رسم الولادة لدى مصالح الحالة المدنية، عبر الإنترنت أو عند الشباك.",
+      "en": "Understand how to request a birth certificate extract from civil status services, online or at the counter.",
+      "zgh": "ⴼⵀⵎ ⴰⵙⵓⵍⴼ ⵏ ⵓⵔⵎⵉⵥ ⵏ ⵜⵓⵙⵙⵏⴰ ⵏ ⵜⵍⴰⵍⵉⵜ ⵖⵔ ⵜⵎⴰⵡⴰⵙⵉⵏ ⵏ ⵜⵓⴷⵔⵜ ⵜⴰⵏⵎⵙⴰⵙⴰⵏⵜ, ⴼ ⵓⵙⵓⴳⵔ ⵏⵖ ⴳ ⵓⵙⴳⵔ."
+    },
+    "keywords": [
+      "extrait de naissance",
+      "état civil",
+      "رسم الولادة",
+      "الحالة المدنية",
+      "نسخة"
+    ],
+    "steps": [
+      {
+        "text": {
+          "fr": "Se connecter au portail de l'état civil ou se présenter au guichet de la commune de naissance.",
+          "ar": "الاتصال ببوابة الحالة المدنية أو الحضور إلى شباك بلدية الميلاد.",
+          "en": "Sign in to the civil status portal or go to the counter of the municipality of birth.",
+          "zgh": "ⴽⵛⵎ ⵖⵔ ⵓⵙⴳⵔ ⵏ ⵜⵓⴷⵔⵜ ⵜⴰⵏⵎⵙⴰⵙⴰⵏⵜ ⵏⵖ ⵣⵔⵉ ⵖⵔ ⵓⵙⴳⵔ ⵏ ⵜⵖⵔⵎⵜ ⵏ ⵜⵍⴰⵍⵉⵜ."
+        },
+        "source_id": "etat-civil-naissance"
+      },
+      {
+        "text": {
+          "fr": "Fournir les informations : nom, prénoms, date et lieu de naissance, noms des parents.",
+          "ar": "تزويد المعلومات: الاسم، اللقب، تاريخ ومكان الميلاد، وأسماء الوالدين.",
+          "en": "Provide the information: surname, first names, date and place of birth, parents' names.",
+          "zgh": "ⴼⴽ ⵉⵏⵖⵎⵉⵙⵏ: ⵉⵙⵎ, ⵉⵙⵎⴰⵡⵏ, ⴰⵣⵣⴰⵢ ⴷ ⵓⵎⵔⵙⵉ ⵏ ⵜⵍⴰⵍⵉⵜ, ⵉⵙⵎⴰⵡⵏ ⵏ ⵉⵎⴰⵙⵙⵏ."
+        },
+        "source_id": "etat-civil-naissance"
+      },
+      {
+        "text": {
+          "fr": "Récupérer l'extrait après traitement, selon le délai indiqué par la mairie.",
+          "ar": "استلام النسخة بعد المعالجة، حسب المدة التي تحددها البلدية.",
+          "en": "Collect the extract after processing, according to the delay indicated by the town hall.",
+          "zgh": "ⴰⵖ ⵓⵔⵎⵉⵥ ⴷⴼⴼⵉⵔ ⵓⵙⵙⵉⴳⵣ, ⵙ ⵓⵣⵣⴰⵢ ⵉⵙⵎⴰⵍ ⵜⵖⵔⵎⵜ."
+        },
+        "source_id": "etat-civil-naissance"
+      }
+    ],
+    "limits": {
+      "fr": "Aucun extrait n'est délivré ici. Les délais et frais dépendent de la commune concernée.",
+      "ar": "لا يتم إصدار أي نسخة هنا. المدة والرسوم تختلفان حسب البلدية المعنية.",
+      "en": "No extract is issued here. Delays and fees depend on the municipality concerned.",
+      "zgh": "ⵓⵔ ⵉⵜⵜⵓⴼⴽⴰ ⵓⵔⵎⵉⵥ ⴳ ⵉⵏⵏ. ⵉⵣⵣⴰⵢⵏ ⴷ ⵉⵙⵓⴳⴰⵙ ⵉⵎⵙⴰⵙⴰⵏ ⴷ ⵜⵖⵔⵎⵜ ⵉⵎⵙⴰⵙⴰⵏ."
+    },
+    "sources": [
+      {
+        "id": "etat-civil-naissance",
+        "title": "État civil — Extrait d'acte de naissance",
+        "url": "https://www.etatcivil.gov.ma/fr/extrait-naissance",
+        "checked_on": "2026-12-17",
+        "excerpt": "L'extrait d'acte de naissance peut être demandé auprès de l'officier de l'état civil du lieu de naissance, sur présentation des pièces justificatives."
+      }
+    ]
+  },
+  {
+    "id": "logement-social",
+    "version": "2026-12-17.1",
+    "category": "social",
+    "institution": "Ministère de l'Habitat",
+    "title": {
+      "fr": "Déposer une demande de logement social",
+      "ar": "تقديم طلب سكن اجتماعي",
+      "en": "Apply for social housing",
+      "zgh": "ⵙⵓⴳⵓⵔ ⴰⵙⵓⵍⴼ ⵏ ⵓⵎⴷⴷⵓⵔ ⴰⵏⴰⵎⵓⵏ"
+    },
+    "summary": {
+      "fr": "Comprendre les conditions et les étapes pour s'inscrire sur la liste d'attente d'un logement social.",
+      "ar": "فهم الشروط والخطوات للتسجيل في لائحة الانتظار للسكن الاجتماعي.",
+      "en": "Understand the conditions and steps to join the waiting list for social housing.",
+      "zgh": "ⴼⵀⵎ ⵜⵉⵡⵜⵜⵉⵍⴰⵜⵉⵏ ⴷ ⵜⵉⵔⴳⵉⵏ ⴰⴷ ⵜⵙⵙⵏⵜⵎ ⴳ ⵜⵓⵔⴹⴰ ⵏ ⵓⵎⴷⴷⵓⵔ ⴰⵏⴰⵎⵓⵏ."
+    },
+    "keywords": [
+      "logement social",
+      "habitat",
+      "سكن اجتماعي",
+      "liste d'attente",
+      "قائمة الانتظار"
+    ],
+    "steps": [
+      {
+        "text": {
+          "fr": "Vérifier son éligibilité : revenus, situation familiale et absence de propriété.",
+          "ar": "التحقق من الأهلية: الدخل، الوضع العائلي، وغياب الملكية.",
+          "en": "Check your eligibility: income, family situation and not owning property.",
+          "zgh": "ⵙⵙⵏⵜⵎ ⵜⵎⵓⵔⵜ: ⴰⵣⵣⴰⵢ, ⵜⵓⴷⵔⵜ ⵜⴰⵏⵙⴰⵏⵜ ⴷ ⵓⵔ ⵜⵍⵍⵉ ⵜⵎⵍⴽⵉⵜ."
+        },
+        "source_id": "habitat-logement"
+      },
+      {
+        "text": {
+          "fr": "Constituer le dossier : CNIE, extrait de naissance, justificatif de revenus et de résidence.",
+          "ar": "إعداد الملف: البطاقة الوطنية، نسخة من رسم الولادة، وإثبات الدخل والسكن.",
+          "en": "Prepare the file: CNIE, birth certificate extract, proof of income and residence.",
+          "zgh": "ⵙⵙⴳⵎ ⴰⴼⴰⵢⵍ: CNIE, ⴰⵔⵎⵉⵥ ⵏ ⵜⵍⴰⵍⵉⵜ, ⵓⵙⵙⵏⵜⵎ ⵏ ⵓⵣⵣⴰⵢ ⴷ ⵜⵎⴷⵉⵔⵜ."
+        },
+        "source_id": "habitat-logement"
+      },
+      {
+        "text": {
+          "fr": "Déposer la demande à l'agence urbaine ou à la commune concernée et conserver le numéro d'enregistrement.",
+          "ar": "إيداع الطلب لدى الوكالة الحضرية أو البلدية المعنية والاحتفاظ برقم التسجيل.",
+          "en": "Submit the application to the urban agency or the municipality concerned and keep the registration number.",
+          "zgh": "ⵙⵓⴳⵓⵔ ⴰⵙⵓⵍⴼ ⵖⵔ ⵜⵙⴳⵔⴰⵡⵜ ⵜⴰⵏⴳⵔⴰⵡⵜ ⵏⵖ ⵜⵖⵔⵎⵜ ⵉⵎⵙⴰⵙⴰⵏ ⴷ ⵃⴹⵓ ⵓⵟⵟⵓⵏ ⵏ ⵓⵙⵙⵏⵜⵎ."
+        },
+        "source_id": "habitat-logement"
+      }
+    ],
+    "limits": {
+      "fr": "Aucune demande n'est enregistrée ici. L'attribution dépend des critères de l'agence urbaine et de la disponibilité.",
+      "ar": "لا يتم تسجيل أي طلب هنا. التوزيع يعتمد على معايير الوكالة الحضرية والتوفر.",
+      "en": "No application is recorded here. Allocation depends on the urban agency's criteria and on availability.",
+      "zgh": "ⵓⵔ ⵉⵜⵜⵓⵙⵙⵏⵜⵎ ⵓⵙⵓⵍⴼ ⴳ ⵉⵏⵏ. ⴰⴼⴽⴰ ⵉⵎⵙⴰⵙⴰ ⴷ ⵜⵉⵡⵜⵜⵉⵍⴰⵜⵉⵏ ⵏ ⵜⵙⴳⵔⴰⵡⵜ ⵜⴰⵏⴳⵔⴰⵡⵜ ⴷ ⵜⵍⵍⵓⵣⵉ."
+    },
+    "sources": [
+      {
+        "id": "habitat-logement",
+        "title": "Ministère de l'Habitat — Logement social",
+        "url": "https://www.habitat.gov.ma/fr/logement-social",
+        "checked_on": "2026-12-17",
+        "excerpt": "Le logement social s'adresse aux ménages à revenus limités. Le dossier se dépose auprès de l'agence urbaine ou de la commune d'implantation."
+      }
+    ]
+  },
+  {
+    "id": "cnss-tar",
+    "version": "2026-12-17.1",
+    "category": "travail",
+    "institution": "CNSS",
+    "title": {
+      "fr": "Comprendre l'AMO pour travailleurs indépendants (TAR)",
+      "ar": "فهم التأمين الإجباري عن المرض لغير الأجراء (TAR)",
+      "en": "Understand AMO for self-employed workers (TAR)",
+      "zgh": "ⴼⵀⵎ AMO ⵉ ⵉⵎⵙⵡⴰⵔⵓⵏ ⵉⵎⵙⴳⴷⴰⵢⵏ (TAR)"
+    },
+    "summary": {
+      "fr": "Connaître les conditions d'affiliation et les prestations du régime TAR géré par la CNSS.",
+      "ar": "معرفة شروط الانخراط والتعويضات في نظام تار الذي يديره الصندوق الوطني للضمان الاجتماعي.",
+      "en": "Learn the affiliation conditions and benefits of the TAR scheme managed by the CNSS.",
+      "zgh": "ⵙⵙⵏ ⵜⵉⵡⵜⵜⵉⵍⴰⵜⵉⵏ ⵏ ⵓⵙⵎⵢⴰⵡⴰⵙ ⴷ ⵜⵉⵔⵎⵉⵜ ⵏ ⵓⵙⵔⴳⵉ TAR ⵉⵜⵜⵓⵙⵡⴰⵔⵏ ⵙ CNSS."
+    },
+    "keywords": [
+      "TAR",
+      "travailleur indépendant",
+      "CNSS",
+      "غير الأجراء",
+      "التضامن",
+      "تعويضات"
+    ],
+    "steps": [
+      {
+        "text": {
+          "fr": "S'affilier auprès de la CNSS en qualité de travailleur indépendant non salarié.",
+          "ar": "الانخراط لدى الصندوق الوطني للضمان الاجتماعي بصفتك عاملاً مستقلاً غير أجير.",
+          "en": "Register with the CNSS as a self-employed, non-salaried worker.",
+          "zgh": "ⵙⵎⵢⴰⵡⴰⵙ ⵖⵔ CNSS ⴰⵎ ⵓⵎⵙⵡⴰⵔⵓ ⵉⵎⵙⴳⴷⴰⵢ ⵓⵔ ⵉⴳⵉ ⴰⵎⵙⵓⴳⴳⵯⴰⵙ."
+        },
+        "source_id": "cnss-tar"
+      },
+      {
+        "text": {
+          "fr": "Déclarer ses revenus et verser les cotisations trimestrielles selon le barème applicable.",
+          "ar": "التصريح بالدين وأداء الاشتراكات الربعية حسب التعرفة المطبقة.",
+          "en": "Declare your income and pay quarterly contributions according to the applicable scale.",
+          "zgh": "ⵙⵙⵏ ⴰⵣⵣⴰⵢ ⵏⴽ ⴷ ⴼⴽ ⵜⵉⵔⵎⵉⵜ ⵜⴰⵙⵔⴰⵙⵜ ⵙ ⵓⵙⵎⵓⵜⵜⴳ ⵉⵎⵙⴰⵙⴰⵏ."
+        },
+        "source_id": "cnss-tar"
+      },
+      {
+        "text": {
+          "fr": "Consulter ses droits aux prestations : maternité, maladie, invalidité et retraite.",
+          "ar": "الاستفسار عن الحقوق في التعويضات: الأمومة، المرض، العجز والمعاش.",
+          "en": "Check your entitlement to benefits: maternity, illness, disability and retirement.",
+          "zgh": "ⵙⵙⵏ ⵉⵣⵔⴼⴰⵏ ⵏⴽ ⵖⵔ ⵜⵉⵔⵎⵉⵜ: ⵜⴰⵍⵍⴰⵙⵜ, ⵜⴰⵎⵓⵔⵜ, ⵜⴰⵎⵓⵔⵜ ⵜⴰⵏⴰⴼⵍⴰⵏⵜ ⴷ ⵜⵙⵔⴳⵉⵜ."
+        },
+        "source_id": "cnss-tar"
+      }
+    ],
+    "limits": {
+      "fr": "Aucune affiliation n'est réalisée ici. Les taux et conditions sont fixés par la CNSS.",
+      "ar": "لا يتم أي انخراط هنا. المعدلات والشروط تحددها الصندوق.",
+      "en": "No affiliation is performed here. Rates and conditions are set by the CNSS.",
+      "zgh": "ⵓⵔ ⵉⵜⵜⵓⵙⵎⵢⴰⵡⴰⵙ ⵓⵙⵎⵢⴰⵡⴰⵙ ⴳ ⵉⵏⵏ. ⵜⵉⵙⵔⵜⵉⵏ ⴷ ⵜⵉⵡⵜⵜⵉⵍⴰⵜⵉⵏ ⵜⵜⵓⵙⵎⵏⵉⵜⵏ ⵙ CNSS."
+    },
+    "sources": [
+      {
+        "id": "cnss-tar",
+        "title": "CNSS — Régime des travailleurs indépendants (TAR)",
+        "url": "https://www.cnss.ma/fr/travailleur-independant/tar",
+        "checked_on": "2026-12-17",
+        "excerpt": "Le régime TAR couvre les travailleurs indépendants non salariés. L'affiliation se fait auprès de la CNSS avec déclaration des revenus et paiement des cotisations trimestrielles."
+      }
+    ]
+  },
+  {
+    "id": "eau-electricite",
+    "version": "2026-12-17.1",
+    "category": "social",
+    "institution": "ONEE",
+    "title": {
+      "fr": "Demander un raccordement eau et électricité",
+      "ar": "طلب ربط الماء والكهرباء",
+      "en": "Request water and electricity connection",
+      "zgh": "ⵙⵓⵍⴼ ⴰⵙⵎⵢⴰⵡⴰⵙ ⵏ ⴰⵎⴰⵏ ⴷ ⵜⵎⵙⵉⵎⵉⵜ"
+    },
+    "summary": {
+      "fr": "Comprendre la procédure de raccordement à l'eau potable et à l'électricité pour un nouveau logement.",
+      "ar": "فهم إجراء الربط بالماء الصالح للشرب والكهرباء لسكن جديد.",
+      "en": "Understand the procedure for connecting a new home to drinking water and electricity.",
+      "zgh": "ⴼⵀⵎ ⴰⴱⵔⵉⴷ ⵏ ⵓⵙⵎⵢⴰⵡⴰⵙ ⵖⵔ ⴰⵎⴰⵏ ⵉⵙⵓⴼⴰⵏ ⴷ ⵜⵎⵙⵉⵎⵉⵜ ⵉ ⵜⴰⴷⴷⴰⵔⵜ ⵜⴰⵎⴰⵢⵏⵓⵜ."
+    },
+    "keywords": [
+      "eau",
+      "électricité",
+      "raccordement",
+      "ONEE",
+      "الماء",
+      "الكهرباء",
+      "ربط"
+    ],
+    "steps": [
+      {
+        "text": {
+          "fr": "Constituer le dossier : CNIE, acte de propriété ou contrat de location, et plan de situation.",
+          "ar": "إعداد الملف: البطاقة الوطنية، سند الملكية أو عقد الإيجار، ومخطط الموقع.",
+          "en": "Prepare the file: CNIE, ownership deed or rental contract, and a location plan.",
+          "zgh": "ⵙⵙⴳⵎ ⴰⴼⴰⵢⵍ: CNIE, ⵜⴰⵎⵍⴽⵉⵜ ⵏⵖ ⴰⵎⵢⴰⵡⴰⴹ ⵏ ⵓⵙⵓⵎⵔ, ⴷ ⵓⵙⴽⵉⵍ ⵏ ⵓⵎⵔⵙⵉ."
+        },
+        "source_id": "onee-raccordement"
+      },
+      {
+        "text": {
+          "fr": "Déposer la demande à l'agence régionale de l'ONEE ou au distributeur concerné.",
+          "ar": "إيداع الطلب لدى الوكالة الإقليمية للوكالة الوطنية للكهرباء والماء أو الموزع المعني.",
+          "en": "Submit the application to the ONEE regional agency or the utility concerned.",
+          "zgh": "ⵙⵓⴳⵓⵔ ⴰⵙⵓⵍⴼ ⵖⵔ ⵜⵙⴳⵔⴰⵡⵜ ⵜⴰⵏⵎⵏⴰⴹⵜ ⵏ ONEE ⵏⵖ ⵓⵎⵙⵙⵓⴼⵓ ⵉⵎⵙⴰⵙⴰⵏ."
+        },
+        "source_id": "onee-raccordement"
+      },
+      {
+        "text": {
+          "fr": "Payer les frais de raccordement après réception du devis et attendre la mise en service.",
+          "ar": "دفع تكاليف الربط بعد استلام الفاتورة التقديرية وانتظار تشغيل الخدمة.",
+          "en": "Pay the connection fees after receiving the quote and wait for service activation.",
+          "zgh": "ⴼⴽ ⵉⵙⵓⴳⴰⵙ ⵏ ⵓⵙⵎⵢⴰⵡⴰⵙ ⴷⴼⴼⵉⵔ ⵓⵎⵢⴰⵡⴰⴹ ⴷ ⵔⴰⵊⴰ ⵜⵍⵍⴰⵙⵜ ⵏ ⵜⵎⴰⵡⴰⵙⵜ."
+        },
+        "source_id": "onee-raccordement"
+      }
+    ],
+    "limits": {
+      "fr": "Aucun raccordement n'est réalisé ici. Les frais et délais dépendent de la zone et du distributeur.",
+      "ar": "لا يتم أي ربط هنا. الرسوم والمدة تختلفان حسب المنطقة والموزع.",
+      "en": "No connection is performed here. Fees and delays depend on the area and the utility.",
+      "zgh": "ⵓⵔ ⵉⵜⵜⵓⵙⵎⵢⴰⵡⴰⵙ ⵓⵙⵎⵢⴰⵡⴰⵙ ⴳ ⵉⵏⵏ. ⵉⵙⵓⴳⴰⵙ ⴷ ⵉⵣⵣⴰⵢⵏ ⵉⵎⵙⴰⵙⴰⵏ ⴷ ⵜⵙⴳⴰ ⴷ ⵓⵎⵙⵙⵓⴼⵓ."
+    },
+    "sources": [
+      {
+        "id": "onee-raccordement",
+        "title": "ONEE — Raccordement eau et électricité",
+        "url": "https://www.onee.org.ma/fr/raccordement",
+        "checked_on": "2026-12-17",
+        "excerpt": "Le raccordement à l'eau et à l'électricité se fait sur demande auprès de l'ONEE ou du distributeur local, après constitution du dossier technique."
+      }
+    ]
+  }
+]

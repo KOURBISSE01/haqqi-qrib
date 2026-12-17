@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#087A52" />
+    <script>
+      // Applique le thème et la langue enregistrés avant le premier rendu (évite le flash).
+      (function () {
+        try {
+          var theme = localStorage.getItem('haqqi.theme');
+          if (theme !== 'light' && theme !== 'dark') {
+            theme = 'light';
+          }
+          document.documentElement.dataset.theme = theme;
+          var size = localStorage.getItem('haqqi.textsize');
+          if (size === 'large') document.documentElement.dataset.textsize = 'large';
+          var lang = localStorage.getItem('haqqi.lang');
+          if (lang !== 'fr' && lang !== 'ar' && lang !== 'en' && lang !== 'zgh') lang = 'ar';
+          document.documentElement.lang = lang;
+          document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#07120E' : '#087A52');
+        } catch (e) { /* stockage indisponible */ }
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&family=Cairo:wght@400;600;700;800&family=Noto+Sans+Tifinagh&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>Haqqi Qrib — حقّي قريب</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
