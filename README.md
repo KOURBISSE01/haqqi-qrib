@@ -9,7 +9,7 @@
 | Assistant IA | <img src="docs/demo/assistant.png" width="260"> |
 | Assistant — mode vocal | <img src="docs/demo/assistant-voice.png" width="260"> |
 
-**Équipe :** Aya El Karnouni · Mohamed Amine Najja · Aymane Kourbisse (compte GitHub : `KOURBISSE01`)
+**Équipe :** Aya El Karnouni · Mohamed Amine Najja · Aymane Kourbisse (compte GitHub : `KOURBISSE01`) · Asmaa El Khadiri
 
 **Onglet principal — Fhemni :** photo, scan ou PDF d’un courrier fictif → OCR (API vision ou Tesseract) → **quatre réponses** : ce que dit le courrier, ce qu’il faut faire (avec échéance et preuve), ce qui manque ou reste à confirmer, la prochaine étape. Champs extraits et correction repliés derrière « Voir les champs extraits », plan/brouillon/relais derrière « Préparer ma démarche ». `POST /fhemni/analyse` (multipart `file`), `GET /cases/{id}/reading`.
 
